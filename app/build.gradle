@@ -6,6 +6,10 @@ plugins {
 android {
     namespace 'io.github.vollero.outingradio'
     compileSdk 36
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
     defaultConfig {
         applicationId 'io.github.vollero.outingradio'
         minSdk 31
@@ -14,6 +18,8 @@ android {
         versionName '0.1.0'
     }
 }
+kotlin { jvmToolchain(17) }
+
 dependencies {
     implementation 'com.squareup.okhttp3:okhttp:4.12.0'
     testImplementation 'junit:junit:4.13.2'
