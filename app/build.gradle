@@ -1,0 +1,20 @@
+plugins {
+    id 'com.android.application' version '8.11.1'
+    id 'org.jetbrains.kotlin.android' version '2.2.20'
+}
+
+android {
+    namespace 'io.github.vollero.outingradio'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'io.github.vollero.outingradio'
+        minSdk 31
+        targetSdk 36
+        versionCode 1
+        versionName '0.1.0'
+    }
+}
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    testImplementation 'junit:junit:4.13.2'
+}
